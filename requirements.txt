@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlmodel
+python-multipart
+pydantic
+passlib[bcrypt]
+python-jose
+pypdf
+docx2txt
+pandas
